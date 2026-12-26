@@ -1,6 +1,6 @@
 # Kassenbuch einer Tankstelle
 
-Ein blätterbares Übungsbuch für Python und pandas: 14 Aufgaben mit Tipps, Ergebnissen und Lösungscode zu 1,35 Millionen Kassenzeilen.
+Ein blätterbares Übungsbuch für Python und pandas: 14 Aufgaben mit erklärten Befehlen, Tipps, Ergebnissen und Lösungscode zu 1,35 Millionen Kassenzeilen.
 
 **[Buch aufschlagen](https://wvless.github.io/tankstellen-kassenbuch/)** · **[Interaktive Demo](https://wvless.github.io/tankstellen-kassenbuch/demo.html)** · **[Daten laden (21 MB)](https://github.com/wvless/tankstellen-kassenbuch/raw/main/docs/kassenbuch_tankstelle.csv.gz)**
 
@@ -22,9 +22,9 @@ In den Daten stecken echte Zusammenhänge, absichtliche Fehler und einige Auffä
 | 2. Zusammenhänge | Stoßzeiten, Günstig tanken, Bargeldbestand, Bonusprogramm, Warenkorb |
 | 3. Detektiv und Machine Learning | Storno-Detektiv, Bonuskarten-Detektiv, Kassenausfall, Tagesgeschäft vorhersagen, Big Data ohne genug RAM |
 
-Tipp, Ergebnis und Lösungscode sind im Buch einzeln zugeklappt. Du kannst also erst selbst rechnen und dann vergleichen.
+Zu jeder Aufgabe gibt es vier zugeklappte Felder: Werkzeuge, Tipp, Ergebnis und Lösungscode. Die Werkzeuge erklären jeden Befehl an einer winzigen Tabelle, ohne den Lösungsweg zu verraten. Du kannst also erst selbst rechnen und dann vergleichen.
 
-![Doppelseite aus dem Buch: links die Aufgabe, rechts Tipp, Ergebnis und Lösungscode](docs/bilder/aufgabe.png)
+![Doppelseite aus dem Buch: links die Aufgabe, rechts Werkzeuge, Tipp, Ergebnis und Lösungscode](docs/bilder/aufgabe.png)
 
 ## Loslegen
 
